@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "postmcp": {
+      "command": "node",
+      "args": ["C:/Users/USER/Documents/webdev/PROJECTs/postmcp/dist/index.js"],
+      "env": {
+        "COLLECTION_PATHS": ""
+      }
+    }
+  }
+}
